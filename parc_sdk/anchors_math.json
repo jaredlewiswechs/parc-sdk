@@ -1,0 +1,54 @@
+{
+  "exponents": {
+    "correct": [
+      "the exponent tells how many times to multiply the base",
+      "the exponent is the number of repeated multiplications",
+      "the exponent is the power"
+    ],
+    "misconceptions": {
+      "base_confusion": [
+        "the exponent is the big number at the bottom",
+        "the base is what changes with repeated multiplication",
+        "the exponent is the base"
+      ],
+      "multiply_confusion": [
+        "you multiply the exponent and base together",
+        "the exponent means multiply by the number"
+      ]
+    }
+  },
+  "separation_of_powers": {
+    "correct": [
+      "congress makes the laws",
+      "the legislative branch makes laws",
+      "the lawmaking power belongs to congress"
+    ],
+    "misconceptions": {
+      "president_makes_laws": [
+        "the president makes the laws",
+        "the president creates laws",
+        "the president writes laws"
+      ],
+      "supreme_court_makes_laws": [
+        "the supreme court makes the laws",
+        "judges make laws",
+        "the court creates laws"
+      ]
+    }
+  },
+  "equality_operator": {
+    "correct": [
+      "the double equals checks for equality",
+      "== is used to compare values",
+      "double equals compares things"
+    ],
+    "misconceptions": {
+      "assignment_confusion": [
+        "you use one equals to compare values",
+        "x = 5 checks if x equals 5",
+        "equals sign is used to compare"
+      ]
+    }
+  }
+}
+
